@@ -1,5 +1,9 @@
 # animact-eval
 
+[![CI](https://github.com/binghaoxiaoha/animact-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/binghaoxiaoha/animact-eval/actions/workflows/ci.yml)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.13992-b31b1b.svg)](https://arxiv.org/abs/2612.13992)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Unofficial reproduction of the **ANIMACT** capability taxonomy and VLM-judge evaluation protocol for multi-reference animated video generation ([arXiv:2612.13992](https://arxiv.org/abs/2612.13992), Dec 2026).
 
 ANIMACT evaluates whether a reference-conditioned video model can execute a short multi-character story: preserving character identity, props, role assignments, contact interactions, and physical stability across shots. This repository implements the paper's **14 overall rubric axes (OR1–OR14)**, **8 targeted capability probes (M1–M8)**, **story-instantiated AI-judge prompt (Appendix A.10)**, and **statistical analysis pipeline**, with pluggable VLM judge backends.
