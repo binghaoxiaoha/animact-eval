@@ -7,7 +7,7 @@ name = "animact-eval"
 version = "0.1.0"
 description = "Unofficial reproduction of the ANIMACT capability taxonomy and VLM judge protocol for multi-reference animated video generation"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "binghaoxiaoha" }]
 keywords = ["video-generation", "benchmark", "animation", "vlm-judge", "evaluation", "ANIMACT"]

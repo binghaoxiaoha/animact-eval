@@ -28,7 +28,7 @@ ANIMACT evaluates whether a reference-conditioned video model can execute a shor
 
 ## Installation
 
-Requires Python 3.9+. The core engine, CLI, and offline demo have **zero third-party dependencies**.
+Requires Python 3.10+. The core engine, CLI, and offline demo have **zero third-party dependencies**.
 
 ```bash
 git clone https://github.com/binghaoxiaoha/animact-eval.git
