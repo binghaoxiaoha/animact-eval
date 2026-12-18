@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "animact-eval"
+version = "0.1.0"
+description = "Unofficial reproduction of the ANIMACT capability taxonomy and VLM judge protocol for multi-reference animated video generation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "binghaoxiaoha" }]
+keywords = ["video-generation", "benchmark", "animation", "vlm-judge", "evaluation", "ANIMACT"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+video = ["Pillow>=9.0", "av>=10.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+animact-eval = "animact_eval.cli:main"
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.13992"
+
+[tool.setuptools.packages.find]
+where = ["src"]

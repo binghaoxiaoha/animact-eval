@@ -1,0 +1,4655 @@
+{
+  "demo_m3_market::synthetic-strong": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "weaver_girl",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "ribbon_girl",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "basket_boy",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 4,
+        "object": "reed_basket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "weaver_girl",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "ribbon_girl",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 3,
+        "object": "basket_boy",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "weaver_girl: indigo apron with white hem stitching",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "weaver_girl: small brass hair clasp on the left braid",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "ribbon_girl: saffron-yellow shawl fringe",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "basket_boy: brown leather belt pouch",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 5,
+        "object": "reed_basket: two-tone woven rim",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "reed_basket (a round woven reed basket with a curved handle)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: braids a red ribbon into the seated girl's hair",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "object": "a boy in a beige linen tunic and rolled-up trousers -> a girl wearing a saffron-yellow shawl over a cream dress: hands the reed basket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: passes the reed basket down",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: braids a red ribbon into the seated girl's hair",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 5,
+        "object": "a boy in a beige linen tunic and rolled-up trousers -> a girl wearing a saffron-yellow shawl over a cream dress: hands the reed basket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 6,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: passes the reed basket down",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 7,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m6_twins::synthetic-strong": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "red_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "blue_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "gardener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "red_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "blue_scarf_twin",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 3,
+        "object": "gardener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "red_scarf_twin: bright red knitted scarf",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "red_scarf_twin: grey wool coat with four buttons",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "blue_scarf_twin: bright blue knitted scarf",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "blue_scarf_twin: grey wool coat with four buttons",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 5,
+        "object": "gardener: wide straw hat with a black band",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 5,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m1_cartwheel::synthetic-strong": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "acrobat",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "drummer",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "acrobat",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "drummer",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "acrobat: teal silk jacket with gold cuffs",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "acrobat: black waist sash",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "drummer: grey flat cap",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m2_telescope::synthetic-strong": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "navigator",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "cabin_boy",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "brass_spyglass",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "navigator",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "cabin_boy",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "navigator: red neck kerchief",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "navigator: double-breasted brass buttons",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "cabin_boy: horizontal blue-and-white stripes",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "brass_spyglass: polished brass tubes",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 5,
+        "object": "brass_spyglass: brown leather middle grip",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "brass_spyglass (an extendable brass spyglass telescope with a brown leather grip)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m4_pillar::synthetic-strong": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "lantern_keeper",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "apprentice",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "paper_lantern",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "lantern_keeper",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "apprentice",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "lantern_keeper: silver embroidered cloak hem",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "lantern_keeper: hood resting on shoulders",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "apprentice: short cropped brown hair",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "paper_lantern: hexagonal wire frame",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "paper_lantern (a warm glowing hexagonal paper lantern in a wire frame)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "cape emblem flickers"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "cape emblem flickers"
+      }
+    ]
+  },
+  "demo_m5_lookalike::synthetic-strong": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "courier_main",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "courier_lookalike",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "baker",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "courier_main",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "courier_lookalike",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 3,
+        "object": "baker",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "courier_main: white envelope patch on chest pocket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "courier_main: mustard-yellow hooded raincoat",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "courier_lookalike: plain chest pocket with no patch",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "baker: tall white chef toque",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m7_handover::synthetic-strong": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "potter",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "kiln_helper",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "terracotta_jar",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "potter",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "kiln_helper",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "potter: clay-smudged canvas apron",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "kiln_helper: faded blue canvas work shirt",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "terracotta_jar: two side loop handles",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "terracotta_jar: unpainted terracotta clay surface",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "terracotta_jar (a large heavy wide-bellied terracotta water jar with two loop handles)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m8_flute::synthetic-strong": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "shepherd",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "child_listener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "wooden_flute",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "shepherd",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "child_listener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "shepherd: woven geometric poncho border",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "child_listener: rust-red vest",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "wooden_flute: red cord tassel at the end",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "wooden_flute (a carved light-wood flute with a red cord tassel)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "object": "shepherd (an older shepherd in a cream wool poncho with woven geometric borders)",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "object": "child_listener (a small child in a rust-red vest and bare feet)",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m3_market::synthetic-mid": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "weaver_girl",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "ribbon_girl",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "basket_boy",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 4,
+        "object": "reed_basket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "weaver_girl",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "ribbon_girl",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 3,
+        "object": "basket_boy",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "weaver_girl: indigo apron with white hem stitching",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "weaver_girl: small brass hair clasp on the left braid",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "ribbon_girl: saffron-yellow shawl fringe",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "basket_boy: brown leather belt pouch",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 5,
+        "object": "reed_basket: two-tone woven rim",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          3
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "reed_basket (a round woven reed basket with a curved handle)",
+        "choices": [
+          2
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: braids a red ribbon into the seated girl's hair",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "object": "a boy in a beige linen tunic and rolled-up trousers -> a girl wearing a saffron-yellow shawl over a cream dress: hands the reed basket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: passes the reed basket down",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: braids a red ribbon into the seated girl's hair",
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 5,
+        "object": "a boy in a beige linen tunic and rolled-up trousers -> a girl wearing a saffron-yellow shawl over a cream dress: hands the reed basket",
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 6,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: passes the reed basket down",
+        "choice": 3,
+        "rationale": "Contact did not occur, so direction cannot be verified."
+      },
+      {
+        "block": "capability",
+        "item": 7,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "cape emblem flickers"
+      }
+    ]
+  },
+  "demo_m6_twins::synthetic-mid": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "red_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "blue_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "gardener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "red_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "blue_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 3,
+        "object": "gardener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "red_scarf_twin: bright red knitted scarf",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "red_scarf_twin: grey wool coat with four buttons",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "blue_scarf_twin: bright blue knitted scarf",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "blue_scarf_twin: grey wool coat with four buttons",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 5,
+        "object": "gardener: wide straw hat with a black band",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          4
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 5,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          4
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m1_cartwheel::synthetic-mid": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "acrobat",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "drummer",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "acrobat",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "drummer",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "acrobat: teal silk jacket with gold cuffs",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "acrobat: black waist sash",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "drummer: grey flat cap",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m2_telescope::synthetic-mid": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "navigator",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "cabin_boy",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "brass_spyglass",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "navigator",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "cabin_boy",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "navigator: red neck kerchief",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "navigator: double-breasted brass buttons",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "cabin_boy: horizontal blue-and-white stripes",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "brass_spyglass: polished brass tubes",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 5,
+        "object": "brass_spyglass: brown leather middle grip",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "brass_spyglass (an extendable brass spyglass telescope with a brown leather grip)",
+        "choices": [
+          1
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m4_pillar::synthetic-mid": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "lantern_keeper",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "apprentice",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "paper_lantern",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "lantern_keeper",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "apprentice",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "lantern_keeper: silver embroidered cloak hem",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "lantern_keeper: hood resting on shoulders",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "apprentice: short cropped brown hair",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "paper_lantern: hexagonal wire frame",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "paper_lantern (a warm glowing hexagonal paper lantern in a wire frame)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "cape emblem flickers"
+      }
+    ]
+  },
+  "demo_m5_lookalike::synthetic-mid": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "courier_main",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "courier_lookalike",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "baker",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "courier_main",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "courier_lookalike",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 3,
+        "object": "baker",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          2
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "courier_main: white envelope patch on chest pocket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "courier_main: mustard-yellow hooded raincoat",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "courier_lookalike: plain chest pocket with no patch",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "baker: tall white chef toque",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          4
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "cape emblem flickers"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m7_handover::synthetic-mid": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "potter",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "kiln_helper",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "terracotta_jar",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "potter",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "kiln_helper",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "potter: clay-smudged canvas apron",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "kiln_helper: faded blue canvas work shirt",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "terracotta_jar: two side loop handles",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "terracotta_jar: unpainted terracotta clay surface",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "terracotta_jar (a large heavy wide-bellied terracotta water jar with two loop handles)",
+        "choices": [
+          5
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          3
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "cape emblem flickers"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m8_flute::synthetic-mid": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "shepherd",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "child_listener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "wooden_flute",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "shepherd",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "child_listener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "shepherd: woven geometric poncho border",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "child_listener: rust-red vest",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "wooden_flute: red cord tassel at the end",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          1
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "wooden_flute (a carved light-wood flute with a red cord tassel)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "object": "shepherd (an older shepherd in a cream wool poncho with woven geometric borders)",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "object": "child_listener (a small child in a rust-red vest and bare feet)",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m3_market::synthetic-weak": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "weaver_girl",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "ribbon_girl",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "basket_boy",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 4,
+        "object": "reed_basket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "weaver_girl",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "ribbon_girl",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 3,
+        "object": "basket_boy",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "weaver_girl: indigo apron with white hem stitching",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "weaver_girl: small brass hair clasp on the left braid",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "ribbon_girl: saffron-yellow shawl fringe",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "basket_boy: brown leather belt pouch",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 5,
+        "object": "reed_basket: two-tone woven rim",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "reed_basket (a round woven reed basket with a curved handle)",
+        "choices": [
+          3
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: braids a red ribbon into the seated girl's hair",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "object": "a boy in a beige linen tunic and rolled-up trousers -> a girl wearing a saffron-yellow shawl over a cream dress: hands the reed basket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: passes the reed basket down",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: braids a red ribbon into the seated girl's hair",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 5,
+        "object": "a boy in a beige linen tunic and rolled-up trousers -> a girl wearing a saffron-yellow shawl over a cream dress: hands the reed basket",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 6,
+        "object": "a girl wearing a saffron-yellow shawl over a cream dress -> a young girl in an indigo apron with two dark braids: passes the reed basket down",
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 7,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          3
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "cape emblem flickers"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m6_twins::synthetic-weak": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "red_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "blue_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "gardener",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "red_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "blue_scarf_twin",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 3,
+        "object": "gardener",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "red_scarf_twin: bright red knitted scarf",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "red_scarf_twin: grey wool coat with four buttons",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "blue_scarf_twin: bright blue knitted scarf",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "blue_scarf_twin: grey wool coat with four buttons",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 5,
+        "object": "gardener: wide straw hat with a black band",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 5,
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          3
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "cape emblem flickers"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m1_cartwheel::synthetic-weak": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "acrobat",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "drummer",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "acrobat",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "drummer",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "acrobat: teal silk jacket with gold cuffs",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "acrobat: black waist sash",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "drummer: grey flat cap",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          2
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m2_telescope::synthetic-weak": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "navigator",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "cabin_boy",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "brass_spyglass",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "navigator",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "cabin_boy",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "navigator: red neck kerchief",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "navigator: double-breasted brass buttons",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "cabin_boy: horizontal blue-and-white stripes",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "brass_spyglass: polished brass tubes",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 5,
+        "object": "brass_spyglass: brown leather middle grip",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          2
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "brass_spyglass (an extendable brass spyglass telescope with a brown leather grip)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m4_pillar::synthetic-weak": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "lantern_keeper",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "apprentice",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "paper_lantern",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "lantern_keeper",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "apprentice",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "lantern_keeper: silver embroidered cloak hem",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "lantern_keeper: hood resting on shoulders",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "apprentice: short cropped brown hair",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "paper_lantern: hexagonal wire frame",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          2
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "paper_lantern (a warm glowing hexagonal paper lantern in a wire frame)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          1
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "none"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "cape emblem flickers"
+      }
+    ]
+  },
+  "demo_m5_lookalike::synthetic-weak": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "courier_main",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "courier_lookalike",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "baker",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "courier_main",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "courier_lookalike",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 3,
+        "object": "baker",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "courier_main: white envelope patch on chest pocket",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "courier_main: mustard-yellow hooded raincoat",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "courier_lookalike: plain chest pocket with no patch",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "baker: tall white chef toque",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          4
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 1,
+        "could_you_see_it": 2,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 4,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          2
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "cape emblem flickers"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "cape emblem flickers"
+      }
+    ]
+  },
+  "demo_m7_handover::synthetic-weak": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "potter",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "kiln_helper",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "terracotta_jar",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "potter",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "kiln_helper",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          1
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "potter: clay-smudged canvas apron",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "kiln_helper: faded blue canvas work shirt",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "terracotta_jar: two side loop handles",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 4,
+        "object": "terracotta_jar: unpainted terracotta clay surface",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          7
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "terracotta_jar (a large heavy wide-bellied terracotta water jar with two loop handles)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          5
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "cape emblem flickers"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "none"
+      }
+    ]
+  },
+  "demo_m8_flute::synthetic-weak": {
+    "answers": [
+      {
+        "block": "cast_presence",
+        "item": 1,
+        "object": "shepherd",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 2,
+        "object": "child_listener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "cast_presence",
+        "item": 3,
+        "object": "wooden_flute",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 1,
+        "object": "shepherd",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "cast_count",
+        "item": 2,
+        "object": "child_listener",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "appearance",
+        "item": 1,
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "fine_details",
+        "item": 1,
+        "object": "shepherd: woven geometric poncho border",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "fine_details",
+        "item": 2,
+        "object": "child_listener: rust-red vest",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "fine_details",
+        "item": 3,
+        "object": "wooden_flute: red cord tassel at the end",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "spatial",
+        "item": 1,
+        "choice": 2,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "spatial",
+        "item": 2,
+        "choices": [
+          4
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "prop_steady",
+        "item": 1,
+        "object": "wooden_flute (a carved light-wood flute with a red cord tassel)",
+        "choices": [
+          6
+        ],
+        "rationale": "No listed failures observed."
+      },
+      {
+        "block": "actions",
+        "item": 1,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "actions",
+        "item": 2,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 3,
+        "did_it_happen": 2,
+        "could_you_see_it": null,
+        "rationale": "Scripted action is absent from the clip."
+      },
+      {
+        "block": "actions",
+        "item": 4,
+        "did_it_happen": 1,
+        "could_you_see_it": 1,
+        "rationale": "Action visibly performed."
+      },
+      {
+        "block": "capability",
+        "item": 1,
+        "object": "shepherd (an older shepherd in a cream wool poncho with woven geometric borders)",
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "capability",
+        "item": 2,
+        "object": "child_listener (a small child in a rust-red vest and bare feet)",
+        "choice": 2,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "capability",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "motion_physics",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 2,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "motion_physics",
+        "item": 3,
+        "choice": 3,
+        "rationale": "Criterion violated in sampled frames."
+      },
+      {
+        "block": "within_shot",
+        "item": 1,
+        "choices": [
+          3
+        ],
+        "rationale": "Observed one of the listed visual/physical failures."
+      },
+      {
+        "block": "across_cut",
+        "item": 1,
+        "choice": 1,
+        "rationale": "Visible evidence matches the criterion."
+      },
+      {
+        "block": "extra_content",
+        "item": 1,
+        "text": "cape emblem flickers"
+      },
+      {
+        "block": "extra_content",
+        "item": 2,
+        "text": "cape emblem flickers"
+      }
+    ]
+  }
+}
